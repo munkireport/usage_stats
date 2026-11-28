@@ -1,19 +1,9 @@
-<div id="lister" style="font-size: large; float: right;">
-    <a href="/show/listing/usage_stats/usage_stats" title="List">
-        <i class="btn btn-default tab-btn fa fa-list-alt"></i>
-    </a>
-</div>
-<div id="report_btn" style="font-size: large; float: right;">
-    <a href="/show/report/usage_stats/usage_stats" title="Report">
-        <i class="btn btn-default tab-btn fa fa-bar-chart-o"></i>
-    </a>
-</div>
 <div id="sysmetrics_btn" style="font-size: large; float: right; margin-right: 10px; display: none;">
     <a id="usage_stats-sysmetrics" href="#sysmetrics-tab" data-toggle="tab" data-i18n="[title]sysmetrics.title">
         <i class="btn btn-default tab-btn fa fa-area-chart"></i>
     </a>
 </div>
-<h2><i class="fa fa-tachometer"></i> <span data-i18n="usage_stats.usage_stats"></span></h2>
+<h2><span data-i18n="usage_stats.usage_stats"></span></h2>
 <div id="usage_stats-msg" data-i18n="listing.loading" class="col-lg-12 text-center"></div>
 
 <script>

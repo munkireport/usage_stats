@@ -1,14 +1,11 @@
-icon: fa-tachometer
 client_tabs:
     processes-tab:
         view: processes_tab
         i18n: usage_stats.processes
         badge: usage_stats_processes-cnt
-        icon: fa-tasks
     usage_stats-tab:
         view: usage_stats_tab
         i18n: usage_stats.usage_stats
-        icon: fa-tachometer
 listings:
     usage_stats:
         view: usage_stats_listing
