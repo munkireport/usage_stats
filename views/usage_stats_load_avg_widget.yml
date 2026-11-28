@@ -1,0 +1,26 @@
+type: button
+widget_id: usage-stats-load-avg-widget
+api_url: /module/usage_stats/get_load_avg_stats
+i18n_title: usage_stats.load_avg
+listing_link: /show/listing/usage_stats/usage_stats
+icon: fa-tachometer
+i18n_tooltip: usage_stats.tooltips.load_avg
+i18n_empty_result: no_data
+buttons:
+  - label: High
+    class: btn-danger
+    i18n_label: usage_stats.widget.high
+    search_component: usage_stats_load_high
+  - label: Elevated
+    class: btn-warning
+    i18n_label: usage_stats.widget.elevated
+    search_component: usage_stats_load_elevated
+  - label: Normal
+    class: btn-success
+    i18n_label: usage_stats.widget.normal
+    search_component: usage_stats_load_normal
+  - label: Unknown
+    class: btn-default
+    i18n_label: usage_stats.widget.unknown
+    search_component: usage_stats_load_unknown
+    hide_when_zero: true

@@ -1,0 +1,7 @@
+row1:
+    usage_stats_thermal_pressure:
+    usage_stats_cpu_usage:
+    usage_stats_package_watts:
+row2:
+    usage_stats_gpu_busy:
+    usage_stats_load_avg:
