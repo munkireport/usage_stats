@@ -26,39 +26,7 @@ class Usage_stats_controller extends Module_controller
         echo "You've loaded the usage_stats module!";
     }
 
-    /**
-     * Columns allowed for get_scroll_widget (identifier spliced into SQL).
-     * No stock widgets call this endpoint today; keep a tight categorical allowlist.
-     *
-     * @return array
-     */
-    private function scroll_widget_allowed_columns()
-    {
-        return [
-            'thermal_pressure',
-            'gpu_name',
-            'kern_bootargs',
-            'load_avg',
-        ];
-    }
-
-    /**
-     * Sanitize and allowlist a scroll-widget column name.
-     *
-     * @param string $column
-     * @return string|null
-     */
-    private function sanitize_scroll_widget_column($column)
-    {
-        $column = preg_replace('/[^A-Za-z0-9_]+/', '', (string) $column);
-        if ($column === '' || ! in_array($column, $this->scroll_widget_allowed_columns(), true)) {
-            return null;
-        }
-
-        return $column;
-    }
-
-     /**
+/**
      * Get data for scroll widget
      *
      * @return void
@@ -66,11 +34,8 @@ class Usage_stats_controller extends Module_controller
      **/
     public function get_scroll_widget($column)
     {
-        $column = $this->sanitize_scroll_widget_column($column);
-        if ($column === null) {
-            jsonView([]);
-            return;
-        }
+        // Remove non-column name characters
+        $column = preg_replace("/[^A-Za-z0-9_\-]/", '', $column);
 
         $sql = "SELECT COUNT(CASE WHEN `".$column."` <> '' AND `".$column."` IS NOT NULL THEN 1 END) AS count, `".$column."` 
                 FROM usage_stats
