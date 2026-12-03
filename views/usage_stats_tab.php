@@ -1,8 +1,3 @@
-<div id="sysmetrics_btn" style="font-size: large; float: right; margin-right: 10px; display: none;">
-    <a id="usage_stats-sysmetrics" href="#sysmetrics-tab" data-toggle="tab" data-i18n="[title]sysmetrics.title">
-        <i class="btn btn-default tab-btn fa fa-area-chart"></i>
-    </a>
-</div>
 <h2><span data-i18n="usage_stats.usage_stats"></span></h2>
 <div id="usage_stats-msg" data-i18n="listing.loading" class="col-lg-12 text-center"></div>
 
