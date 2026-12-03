@@ -5,6 +5,12 @@ Presents information about network, disk, CPU, and GPU activity
 
 This module is only supported on 10.10 and higher
 
+Remarks
+----
+
+* Stats are a point-in-time snapshot from each MunkiReport run (`powermetrics` / `top`), not continuous monitoring
+* The Usage Stats report widgets summarise thermal pressure, CPU usage, package watts, GPU busy, and load average
+
 Table Schema
 ---
 * timestamp - BIGINT - timestamp of when stats were last pulled
@@ -45,4 +51,3 @@ Table Schema
 * cpu_sys - varchar(255) - CPU used by system
 * cpu_user - varchar(255) - CPU used by user
 * load_avg - varchar(255) - Load average
-
