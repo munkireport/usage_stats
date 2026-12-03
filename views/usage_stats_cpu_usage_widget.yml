@@ -1,0 +1,26 @@
+type: button
+widget_id: usage-stats-cpu-usage-widget
+api_url: /module/usage_stats/get_cpu_usage_stats
+i18n_title: usage_stats.cpu
+listing_link: /show/listing/usage_stats/usage_stats
+icon: fa-microchip
+i18n_tooltip: usage_stats.tooltips.cpu_usage
+i18n_empty_result: no_data
+buttons:
+  - label: High
+    class: btn-danger
+    i18n_label: usage_stats.widget.high
+    search_component: usage_stats_cpu_high
+  - label: Medium
+    class: btn-warning
+    i18n_label: usage_stats.widget.medium
+    search_component: usage_stats_cpu_medium
+  - label: Low
+    class: btn-success
+    i18n_label: usage_stats.widget.low
+    search_component: usage_stats_cpu_low
+  - label: Unknown
+    class: btn-default
+    i18n_label: usage_stats.widget.unknown
+    search_component: usage_stats_cpu_unknown
+    hide_when_zero: true

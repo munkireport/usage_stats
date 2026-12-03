@@ -13,3 +13,18 @@ listings:
 widgets:
     usage_stats_thermal_pressure:
         view: usage_stats_thermal_pressure_widget
+    usage_stats_cpu_usage:
+        view: usage_stats_cpu_usage_widget
+    usage_stats_package_watts:
+        view: usage_stats_package_watts_widget
+    usage_stats_gpu_busy:
+        view: usage_stats_gpu_busy_widget
+    usage_stats_load_avg:
+        view: usage_stats_load_avg_widget
+reports:
+    usage_stats:
+        view: usage_stats_report
+        i18n: usage_stats.usage_stats_report
+detail_widgets:
+    usage_stats_detail:
+        view: usage_stats_detail_widget

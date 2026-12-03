@@ -2,6 +2,7 @@
     "usage_stats": "Usage Stats",
     "kern_bootargs": "Kernel Boot Flags",
     "usage_stats_report": "Usage Stats Report",
+    "general": "General",
     "timestamp": "Stats Pulled",
     "thermal_pressure": "Thermal Pressure",
     "backlights": "Backlights",
@@ -60,5 +61,23 @@
     "usr": "User",
     "mem": "Memory Amount",
     "proc": "Process",
-    "path": "Process Path"
+    "super_cluster": "Super Cluster",
+    "performance_cluster": "Performance Cluster",
+    "efficiency_cluster": "Efficiency Cluster",
+    "path": "Process Path",
+    "widget": {
+        "high": "High",
+        "medium": "Medium",
+        "low": "Low",
+        "elevated": "Elevated",
+        "normal": "Normal",
+        "unknown": "Unknown"
+    },
+    "tooltips": {
+        "thermal_pressure": "Thermal pressure at last report: Critical/Heavy risk throttling; Nominal is normal.",
+        "cpu_usage": "CPU use at last report (100−idle): High 70%+, Medium 30–70%, Low under 30%. Snapshot only.",
+        "package_watts": "CPU package power at last report: High 20W+, Medium 5–20W, Low under 5W.",
+        "gpu_busy": "GPU busy percentage at last report.",
+        "load_avg": "1-minute load at last report: High 8+, Elevated 4–8, Normal under 4—mind core count."
+    }
 }

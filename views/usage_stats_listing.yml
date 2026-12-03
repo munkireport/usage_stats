@@ -1,6 +1,7 @@
-i18n_title: usage_stats.usage_stats_report
+i18n_title: usage_stats.usage_stats
 js_link: module/usage_stats/js/usage_stats
-not_null_column: usage_stats.thermal_pressure
+not_null_column: usage_stats.timestamp
+row_class: usage_stats.cpu_idle
 table:
   - column: machine.computer_name
     i18n_header: listing.computername
@@ -9,7 +10,11 @@ table:
   - column: reportdata.serial_number
     i18n_header: serial
   - {i18n_header: username, column: reportdata.long_username}
-  - {i18n_header: usage_stats.thermal_pressure, column: usage_stats.thermal_pressure, formatter: format_usage_stats_thermal_pressure}
+  - {i18n_header: usage_stats.thermal_pressure, column: usage_stats.thermal_pressure, formatter: format_usage_stats_thermal_pressure, filter: usage_stats_thermal_pressure_filter}
+  - {i18n_header: usage_stats.cpu, column: usage_stats.cpu_idle, formatter: format_usage_stats_cpu_usage_from_idle, filter: usage_stats_cpu_idle_filter}
+  - {i18n_header: usage_stats.package_watts, column: usage_stats.package_watts, formatter: format_usage_stats_watts, filter: usage_stats_package_watts_filter}
+  - {i18n_header: usage_stats.gpu_busy, column: usage_stats.gpu_busy, formatter: format_usage_stats_gpu_busy, filter: usage_stats_gpu_busy_filter}
+  - {i18n_header: usage_stats.load_avg, column: usage_stats.load_avg, formatter: format_usage_stats_load_avg, filter: usage_stats_load_avg_filter}
   - {i18n_header: usage_stats.ibyte_rate_short, column: usage_stats.ibyte_rate, formatter: format_usage_stats_byte_rate}
   - {i18n_header: usage_stats.ibytes, column: usage_stats.ibytes, formatter: format_usage_stats_byte_size}
   - {i18n_header: usage_stats.ipacket_rate_short, column: usage_stats.ipacket_rate, formatter: format_usage_stats_rate}
@@ -26,14 +31,10 @@ table:
   - {i18n_header: usage_stats.wbytes_diff, column: usage_stats.wbytes_diff, formatter: format_usage_stats_byte_size}
   - {i18n_header: usage_stats.wops_per_s_short, column: usage_stats.wops_per_s, formatter: format_usage_stats_rate}
   - {i18n_header: usage_stats.wops_diff, column: usage_stats.wops_diff}
-  - {i18n_header: usage_stats.package_watts, column: usage_stats.package_watts, formatter: format_usage_stats_watts}
   - {i18n_header: usage_stats.freq_hz_short, column: usage_stats.freq_hz, formatter: format_usage_stats_ghz}
   - {i18n_header: usage_stats.freq_ratio, column: usage_stats.freq_ratio, formatter: format_usage_stats_ratio}
   - {i18n_header: usage_stats.gpu_freq_hz_short, column: usage_stats.gpu_freq_hz, formatter: format_usage_stats_mhz}
   - {i18n_header: usage_stats.gpu_freq_ratio, column: usage_stats.gpu_freq_ratio, formatter: format_usage_stats_ratio}
-  - {i18n_header: usage_stats.gpu_busy, column: usage_stats.gpu_busy, formatter: format_usage_stats_ratio}
-  - {i18n_header: usage_stats.cpu_idle, column: usage_stats.cpu_idle}
-  - {i18n_header: usage_stats.cpu_sys, column: usage_stats.cpu_sys}
-  - {i18n_header: usage_stats.cpu_user, column: usage_stats.cpu_user}
-  - {i18n_header: usage_stats.load_avg, column: usage_stats.load_avg}
+  - {i18n_header: usage_stats.cpu_sys, column: usage_stats.cpu_sys, formatter: format_usage_stats_cpu_usage}
+  - {i18n_header: usage_stats.cpu_user, column: usage_stats.cpu_user, formatter: format_usage_stats_cpu_usage}
   - {i18n_header: usage_stats.kern_bootargs, column: usage_stats.kern_bootargs}
